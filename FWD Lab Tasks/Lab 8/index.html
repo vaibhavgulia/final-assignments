@@ -1,0 +1,89 @@
+<html>
+<head>
+    <title>Modern Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-layout">
+        <div id="header">
+            <h1 class="gradient-text">My Portfolio</h1>
+            <ul class="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </div>
+
+        <div id="main-content">
+            <div id="about" class="fade-in-section">
+                <h2>About Me</h2>
+                <img src="images/profile.jpg" alt="Profile" class="profile-pic">
+                <p>I am a B.Tech Computer Science student upgrading my portfolio with modern CSS Grid layouts and animations. I love combining logic design with creative web development.</p>
+            </div>
+
+            <div id="skills">
+                <h2>Skills</h2>
+                <div class="skill-card">
+                    <p>Python & Data Structures</p>
+                    <div class="progress-track">
+                        <div class="progress-fill python-bar"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <p>Web Development</p>
+                    <div class="progress-track">
+                        <div class="progress-fill web-bar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="projects">
+                <h2>Projects</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div class="image-wrapper">
+                            <img src="images/project1.jpg" alt="Gaming Blog">
+                            <div class="overlay">
+                                <span>Gaming Blog UI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="image-wrapper">
+                            <img src="images/project2.jpg" alt="Lab Tasks">
+                            <div class="overlay">
+                                <span>Core Web Tech</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="image-wrapper">
+                            <img src="images/project3.jpg" alt="Logic Simulator">
+                            <div class="overlay">
+                                <span>Tinkercad Circuits</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="interaction-panel">
+                <h2>JavaScript Interaction Panel</h2>
+                <div class="button-container">
+                    <button onclick="welcomeBtn()" class="js-btn">Welcome Button</button>
+                    <button id="quizBtn" class="js-btn">Start Quiz</button>
+                    <button onclick="getSkills()" class="js-btn">Skills Button</button>
+                    <button onclick="checkGrade()" class="js-btn">Check Score</button>
+                </div>
+            </div>
+            
+        </div>
+
+        <div id="footer">
+            <p>© 2026 vaibhav gulia</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
